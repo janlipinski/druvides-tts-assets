@@ -1,0 +1,579 @@
+{
+ "version": "v21-test",
+ "date": "2026-12-28",
+ "sheets": {
+  "druid-cards": {
+   "cols": 5,
+   "rows": 3,
+   "mm": [
+    70,
+    120
+   ],
+   "cards": [
+    "water-sanctuary",
+    "altar-of-ancestors",
+    "whispering-hills",
+    "twin-signs",
+    "risk-weaver",
+    "wellspring-guardian",
+    "deitys-echo",
+    "offering",
+    "gift-to-the-gods",
+    "fortune-acquirer",
+    "circle-warden",
+    "oak-sage",
+    "fall-from-grace"
+   ],
+   "size": [
+    3500,
+    3600
+   ]
+  },
+  "deity-cards-1": {
+   "cols": 6,
+   "rows": 3,
+   "mm": [
+    70,
+    120
+   ],
+   "cards": [
+    "rhiannon",
+    "epona",
+    "ceridwen",
+    "morrigan",
+    "brigid",
+    "danu",
+    "dagda",
+    "lug",
+    "cernunnos",
+    "manannan-mac-lir",
+    "ogma",
+    "arawn",
+    "bran",
+    "aine",
+    "boann",
+    "dian-cecht",
+    "goibniu",
+    "arianrhod"
+   ],
+   "size": [
+    4080,
+    3498
+   ]
+  },
+  "deity-cards-2": {
+   "cols": 6,
+   "rows": 3,
+   "mm": [
+    70,
+    120
+   ],
+   "cards": [
+    "taranis",
+    "belenus",
+    "aengus",
+    "nuada",
+    "badb",
+    "macha",
+    "sucellus",
+    "airmed",
+    "mabon",
+    "gwydion",
+    "nemain",
+    "lir",
+    "sulis",
+    "toutatis",
+    "eriu",
+    "nantosuelta",
+    "belisama",
+    "esus"
+   ],
+   "size": [
+    4080,
+    3498
+   ]
+  },
+  "events": {
+   "cols": 5,
+   "rows": 6,
+   "mm": [
+    80,
+    55
+   ],
+   "cards": [
+    "dagda-celebrations",
+    "outsiders-sacred-grove",
+    "curse-dark-moon",
+    "neighbour-from-west",
+    "menhirs-secrets",
+    "queen-chaos",
+    "upcoming-flooding",
+    "morrigan-battle",
+    "husband-from-war",
+    "bee-colonies",
+    "balance-of-nature",
+    "wise-leaders",
+    "wolves-attack",
+    "healing-herbs",
+    "healer-sick-child",
+    "king-warring-clans",
+    "damaged-bridge",
+    "safe-journey",
+    "epona-horses",
+    "food-for-winter",
+    "plentiful-harvest",
+    "mysterious-travelers",
+    "cave-ancient-spells",
+    "gods-abandoned",
+    "stone-of-destiny",
+    "kings-samhain-feast",
+    "dying-king",
+    "queens-child",
+    "court-druid-counsel",
+    "prince-old-laws"
+   ],
+   "size": [
+    3635,
+    3000
+   ]
+  },
+  "edicts": {
+   "cols": 4,
+   "rows": 3,
+   "mm": [
+    80,
+    55
+   ],
+   "cards": [
+    "edict-1",
+    "edict-2",
+    "edict-3",
+    "edict-4",
+    "edict-5",
+    "edict-6",
+    "edict-7",
+    "edict-8",
+    "edict-9",
+    "edict-10",
+    "edict-11",
+    "edict-12"
+   ],
+   "size": [
+    2908,
+    1500
+   ]
+  }
+ },
+ "images": {
+  "edict-back.jpg": {
+   "mm": [
+    80,
+    55
+   ],
+   "size": [
+    727,
+    500
+   ]
+  },
+  "card-back.jpg": {
+   "mm": [
+    70,
+    120
+   ],
+   "size": [
+    700,
+    1200
+   ]
+  },
+  "event-back.jpg": {
+   "mm": [
+    80,
+    55
+   ],
+   "size": [
+    727,
+    500
+   ]
+  },
+  "board.jpg": {
+   "mm": [
+    385,
+    656.2
+   ],
+   "size": [
+    2400,
+    4090
+   ]
+  },
+  "player-board.png": {
+   "mm": [
+    135.5,
+    135.5
+   ],
+   "size": [
+    1601,
+    1601
+   ]
+  },
+  "spirit-01.png": {
+   "mm": [
+    80,
+    177.2
+   ],
+   "size": [
+    1200,
+    2658
+   ]
+  },
+  "spirit-02.png": {
+   "mm": [
+    80,
+    177.2
+   ],
+   "size": [
+    1200,
+    2658
+   ]
+  },
+  "prophecy-1-back.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-1-ta.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-1-nil.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "crow-1.png": {
+   "mm": [
+    16,
+    16
+   ],
+   "size": [
+    380,
+    380
+   ]
+  },
+  "prophecy-2-back.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-2-ta.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-2-nil.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "crow-2.png": {
+   "mm": [
+    16,
+    16
+   ],
+   "size": [
+    380,
+    380
+   ]
+  },
+  "prophecy-3-back.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-3-ta.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-3-nil.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "crow-3.png": {
+   "mm": [
+    16,
+    16
+   ],
+   "size": [
+    380,
+    380
+   ]
+  },
+  "prophecy-4-back.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-4-ta.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-4-nil.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "crow-4.png": {
+   "mm": [
+    16,
+    16
+   ],
+   "size": [
+    380,
+    380
+   ]
+  },
+  "prophecy-5-back.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-5-ta.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "prophecy-5-nil.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "crow-5.png": {
+   "mm": [
+    16,
+    16
+   ],
+   "size": [
+    380,
+    380
+   ]
+  },
+  "edict-token.png": {
+   "mm": [
+    25,
+    25
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "rune-0.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "rune-1.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "rune-2.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "rune-3.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "rune-4.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "rune-5.png": {
+   "mm": [
+    22,
+    35
+   ],
+   "size": [
+    440,
+    700
+   ]
+  },
+  "spirit-pawn.png": {
+   "mm": [
+    40,
+    40
+   ],
+   "size": [
+    512,
+    512
+   ]
+  },
+  "token-awen.png": {
+   "mm": [
+    15.5,
+    20.0
+   ],
+   "size": [
+    183,
+    236
+   ]
+  },
+  "token-harp.png": {
+   "mm": [
+    16.4,
+    18.1
+   ],
+   "size": [
+    194,
+    214
+   ]
+  },
+  "token-footprint.png": {
+   "mm": [
+    12.4,
+    24.7
+   ],
+   "size": [
+    147,
+    292
+   ]
+  },
+  "token-violation.png": {
+   "mm": [
+    25.0,
+    24.7
+   ],
+   "size": [
+    295,
+    292
+   ]
+  },
+  "token-violated-location.png": {
+   "mm": [
+    38.9,
+    38.6
+   ],
+   "size": [
+    460,
+    456
+   ]
+  },
+  "token-spirit-druid.png": {
+   "mm": [
+    11.9,
+    11.9
+   ],
+   "size": [
+    141,
+    141
+   ]
+  }
+ }
+}
